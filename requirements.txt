@@ -1,0 +1,18 @@
+# Core web server
+flask>=2.3
+
+# Numerical & data handling
+numpy>=1.24
+pandas>=2.0
+
+# Deep learning
+torch>=2.0
+
+# ML utilities & metrics
+scikit-learn>=1.3
+
+# Plotting (training charts served by the dashboard)
+matplotlib>=3.7
+
+# Progress bars (training script)
+tqdm>=4.65
